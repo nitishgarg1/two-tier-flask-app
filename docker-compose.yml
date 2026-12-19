@@ -23,9 +23,9 @@ services:
       start_period: 60s
 
   flask-app:
-    build:
-     context: .
-    # image: nitishgarg2605/flaskapp
+    # build:
+    #  context: .
+    image: nitishgarg2605/flaskapp
     # container_name: flask-app
     ports:
       - "5000:5000"
